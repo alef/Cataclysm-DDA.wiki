@@ -31,6 +31,12 @@ sudo tar xJf mxe-x86_64.tar.xz -C /opt
 curl -L -o libbacktrace-x86_64-w64-mingw32.tar.gz https://github.com/Qrox/libbacktrace/releases/download/2020-01-03/libbacktrace-x86_64-w64-mingw32.tar.gz
 shasum -a 256 -c ./build-scripts/libbacktrace-x86_64-w64-mingw32-sha256
 sudo tar -xzf libbacktrace-x86_64-w64-mingw32.tar.gz --exclude=LICENSE -C /opt/mxe/usr/x86_64-w64-mingw32.static.gcc11
+cat >VERSION.txt <<EOL
+  build type: windows-tiles-sounds-x64
+  build number: 2022-11-14-0620
+  commit sha: fbfd667adb146f64f0c5699b68f6f05103
+  commit url: https://github.com/CleverRaven/Cataclysm-DDA/commit/fbfdadb146f64f0c5699b68f6f0382a455103
+EOL
 make -j$((`nproc`+0)) CROSS=/opt/mxe/usr/bin/x86_64-w64-mingw32.static.gcc11- TILES=1 SOUND=1 RELEASE=1 LOCALIZE=1 LANGUAGES=all BACKTRACE=1 PCH=0 bindist
 ```
 
