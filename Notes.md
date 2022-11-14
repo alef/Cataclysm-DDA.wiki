@@ -21,6 +21,19 @@ c:msbuild.exe -m -p:Configuration=Release -p:Platform=x64 "-target:Cataclysm-vcp
 ```
 
 # Linux Ubuntu 20.04
+## From GHA Windows Tiles Sound x64
+```
+sudo apt-get install gettext
+curl -L -o mxe-x86_64.tar.xz https://github.com/BrettDong/MXE-GCC/releases/download/mxe-gcc-11.2/mxe-${{ matrix.mxe }}.tar.xz
+curl -L -o mxe-x86_64.tar.xz.sha256 https://github.com/BrettDong/MXE-GCC/releases/download/mxe-gcc-11.2/mxe-${{ matrix.mxe }}.tar.xz.sha256
+shasum -a 256 -c ./mxe-x86_64.tar.xz.sha256
+sudo tar xJf mxe-x86_64.tar.xz -C /opt
+curl -L -o libbacktrace-x86_64-w64-mingw32.tar.gz https://github.com/Qrox/libbacktrace/releases/download/2020-01-03/libbacktrace-x86_64-w64-mingw32.tar.gz
+shasum -a 256 -c ./build-scripts/libbacktrace-x86_64-w64-mingw32-sha256
+sudo tar -xzf libbacktrace-x86_64-w64-mingw32.tar.gz --exclude=LICENSE -C /opt/mxe/usr/x86_64-w64-mingw32.static.gcc11
+make -j$((`nproc`+0)) CROSS=/opt/mxe/usr/bin/x86_64-w64-mingw32.static.gcc11- TILES=1 SOUND=1 RELEASE=1 LOCALIZE=1 LANGUAGES=all BACKTRACE=1 PCH=0 bindist
+```
+
 ```
 sudo apt-get update
 sudo apt-get install cmake ninja-build curl zip unzip tar mingw-w64 doxygenmingw-w64 gettext g++ pkg-config
