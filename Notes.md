@@ -19,6 +19,11 @@ c:
 cd \Program Files\Microsoft Visual Studio\2022\Community\Msbuild\Current\Bin\amd64
 c:msbuild.exe -m -p:Configuration=Release -p:Platform=x64 "-target:Cataclysm-vcpkg-static;JsonFormatter-vcpkg-static" msvc-full-features\Cataclysm-vcpkg-static.sln
 ```
+or 
+
+```
+cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_MANIFEST_DIR=msvc-full-features -DTILES=ON -DCURSES=OFF -DSOUND=ON -DRELEASE=1 -B out/build
+```
 
 # Linux Ubuntu 20.04
 ## From GHA Windows Tiles Sound x64
