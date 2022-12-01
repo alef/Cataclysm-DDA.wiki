@@ -30,9 +30,5 @@ class windows_tiles_sounds_x64_msvc
 windows_tiles_sounds_x64_msvc : +String description="Target 64-bit Windows using VS in RelWithDebInfo"
 windows_tiles_sounds_x64_msvc : +Cache CMAKE_PROJECT_INCLUDE_BEFORE="${sourceDir}/build-scripts/windows-tiles-sounds-x64-msvc.cmake"
 windows_tiles_sounds_x64_msvc : +Cache CMAKE_BUILD_TYPE="RelWithDebInfo"
-windows_tiles_sounds_x64_msvc : +Cache RELEASE="True"
-windows_tiles_sounds_x64_msvc : +Cache CURSES="True"
-windows_tiles_sounds_x64_msvc : +Cache LOCALIZE="True"
-windows_tiles_sounds_x64_msvc : +Cache TILES="True"
-windows_tiles_sounds_x64_msvc : +Cache TESTS="True"
+windows_tiles_sounds_x64_msvc : +Cache RELEASE="True" CURSES="True" LOCALIZE="True" TILES="True" TESTS="False"
 ```
