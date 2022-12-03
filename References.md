@@ -1,26 +1,27 @@
 # Standard Build - Windows Tiles Sounds x64 MSVC
 ```
-            arch: x64
-            os: windows-2019
-            mxe: none
-            ext: zip
-            content: application/zip
-            sound: 1
-
+arch: x64
+os: windows-2019
+mxe: none
+ext: zip
+content: application/zip
+sound: 1
+```
+```
 cat >VERSION.txt <<EOL
 build type: windows-tiles-sounds-x64-msvc
 build number: 2022-08-27-0708
 commit sha: aa80ff7838c77ecbaae42d18a74bc207e3bd90cd
 commit url: https://github.com/CleverRaven/Cataclysm-DDA/commit/aa80ff7838c77ecbaae42d18a74bc207e3bd90cd
 EOL
-
+```
+```
 vcpkg integrate install
 c:
 cd \Program Files\Microsoft Visual Studio\2022\Community\Msbuild\Current\Bin\amd64
 c:msbuild.exe -m -p:Configuration=Release -p:Platform=x64 "-target:Cataclysm-vcpkg-static;JsonFormatter-vcpkg-static" msvc-full-features\Cataclysm-vcpkg-static.sln
 ```
-or 
-
+Or
 ```
 cmake -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_MANIFEST_DIR=msvc-full-features -DTILES=ON -DCURSES=OFF -DSOUND=ON -DRELEASE=1 -B out/build
 ```
@@ -119,7 +120,7 @@ SDL2 find_package() name changes when using VCPKG.
      target_link_libraries(main PRIVATE SDL2::SDL2_ttf)
 ```
 
-# CMakeModules
+# ✔ CMakeModules
 ```
 CheckLibraryExists since v2.8.2
 FindCurses since v3.21.0
