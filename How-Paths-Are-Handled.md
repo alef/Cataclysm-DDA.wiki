@@ -3,8 +3,14 @@
  base ←
 ```
 _Base path for all game data subdirectories_
-`--basepath <dir>` calls `PATH_INFO::init_base_path(dir); set_standard_filenames()`<br/>
+
+`--basepath <dir>` calls `PATH_INFO::init_base_path(dir); set_standard_filenames()`
+
 `#if defined(PREFIX)` calls `PATH_INFO::init_base_path(PREFIX)`
+
+`Makefile` uses `PREFIX` for Linux and Cygwin builds, and if set will enable `DATA_DIR_PREFIX`.<br/>
+`DATA_PREFIX = $(DESTDIR)$(PREFIX)/share/cataclysm-dda/`
+
 ```
  ...
  config
