@@ -1,0 +1,28 @@
+
+ cata_path::root_path {
+ base
+
+↑ `--basepath <dir>` calls `PATH_INFO::init_base_path(dir); set_standard_filenames()`
+
+Base path for all game data subdirectories
+
+ config
+
+ data
+
+↑ `--datadir <dir>` calls `PATH_INFO::set_datadir(<dir>)`
+
+Sub directory from which game data is loaded
+
+ memorial
+
+ save
+
+ user
+
+↑ `--userdir <dir>` calls `PATH_INFO::init_user_dir(); set_standard_filenames()`
+
+Base path for user-overrides to files from the ./data directory and named below
+
+ unknown
+ }
