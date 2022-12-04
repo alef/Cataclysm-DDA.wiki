@@ -17,7 +17,9 @@ _Base path for all game data subdirectories_
  data  ←
 ```
 _Sub directory from which game data is loaded_
-`--datadir <dir>` calls `PATH_INFO::set_datadir(<dir>)`<br/>
+
+`--datadir <dir>` calls `PATH_INFO::set_datadir(<dir>)`
+
 `#if defined(DATA_DIR_PREFIX)` appends to `datadir`
  * `basepath + "share/cataclysm-dda"`<br/>
  * else, `basepath + "data/"`
@@ -28,6 +30,7 @@ _Sub directory from which game data is loaded_
  user ←
 ```
 _Base path for user-overrides to files from the ./data directory and named below_
+
 `--userdir <dir>` calls `PATH_INFO::init_user_dir(); set_standard_filenames()`
 ```
  ...
