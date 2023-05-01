@@ -135,10 +135,14 @@ CataclysmDDA specific options:
 
 ```
 All available test cases:
+  act_multiple_construction
+      [activities][construction][zones]
+  npc_act_multiple_construction
+      [activities][construction][npc][zones]
   place_active_item_at_various_coordinates
       [item]
   active_items_processed_regularly
-      [item]
+      [active_item]
   activity_counter_from_1_to_300
       [activity_tracker]
   activity_tracker_from_300_to_1
@@ -149,10 +153,6 @@ All available test cases:
       [activity_tracker]
   activity_tracker_string_representation
       [activity_tracker]
-  act_multiple_construction
-      [activities][construction][zones]
-  npc_act_multiple_construction
-      [activities][construction][npc][zones]
   hardcoded and json addictions
       [addiction]
   check caffeine addiction effects
@@ -189,6 +189,8 @@ All available test cases:
       [ammo][ammo_types]
   ammo default
       [ammo][ammo_default]
+  barrel test
+      [ammo][weapon]
   archery_damage_thresholds
       [archery][balance]
   battery tool mod test
@@ -241,24 +243,7 @@ All available test cases:
       [cardio][health]
   cardio is affected by athletics skill
       [athletics][cardio]
-  utf8_width
-      [catacharset]
-  utf8_display_split
-      [catacharset]
-  base64
-      [catacharset]
-  utf8_to_wstr
-      [catacharset]
-  wstr_to_utf8
-      [catacharset]
-  localized_compare
-      [catacharset]
-  u32_to_lowercase
-      [catacharset]
-  remove_accent
-      [catacharset]
-  utf8_view
-      [catacharset]
+  cartesian_product
   string_starts_with
       [utility]
   string_ends_with
@@ -296,23 +281,27 @@ All available test cases:
       [variant]
   variant_is_valid
       [variant]
-  Basic limb score test
-      [character][encumbrance]
-  Basic character modifier test
-      [character][encumbrance]
-  Body part armor vs. damage
-      [character]
-  Mutation armor vs. damage
-      [character][mutation]
-  Multi-limbscore modifiers
-      [character]
-  Slip prevention modifier / weighted-list multi-score modifiers
-      [character]
-  Weighted limb types
-      [character]
+  utf8_width
+      [catacharset]
+  utf8_display_split
+      [catacharset]
+  base64
+      [catacharset]
+  utf8_to_wstr
+      [catacharset]
+  wstr_to_utf8
+      [catacharset]
+  localized_compare
+      [catacharset]
+  u32_to_lowercase
+      [catacharset]
+  remove_accent
+      [catacharset]
+  utf8_view
+      [catacharset]
   body mass index determines weight description
       [biometrics][bmi][weight]
-  stored kcal ratio determines body mass index
+  stored kcal ratio influences body mass index
       [biometrics][bmi][kcal]
   body mass index determines maximum healthiness
       [biometrics][bmi][max]
@@ -395,6 +384,22 @@ All available test cases:
   suffering from asphyxiation
       [char][oxygen][suffer]
   char_validity_check
+  Basic limb score test
+      [character][encumbrance]
+  Basic character modifier test
+      [character][encumbrance]
+  Body part armor vs. damage
+      [character]
+  Mutation armor vs. damage
+      [character][mutation]
+  Multi-limbscore modifiers
+      [character]
+  Slip prevention modifier / weighted-list multi-score modifiers
+      [character]
+  Weighted limb types
+      [character]
+  zone unloading ammo belts
+      [activities][ammo_belt][items][unload][zones]
   zone sorting comestibles 
       [activities][food][items][zones]
   colony basics
@@ -474,7 +479,11 @@ All available test cases:
       [crafting][proficiency]
   proficiency_gain_long_craft
       [crafting][proficiency]
+  crafting_failure_rates_match_calculated
+      [crafting][random]
   UPS shows as a crafting component
+      [crafting][ups]
+  UPS modded tools
       [crafting][ups]
   tools use charge to craft
       [charge][crafting]
@@ -540,6 +549,8 @@ All available test cases:
       [cube_direction]
   cube_direction_subtract_int
       [cube_direction]
+  Damage indicator thresholds
+      [damage_level][item]
   Degradation on spawned items
       [degradation][item]
   Items that get damaged gain degradation
@@ -552,14 +563,6 @@ All available test cases:
       [degradation][item]
   poisson_distribution
       [distribution]
-  effective damage per second
-      [dps][effective]
-  effective vs actual damage per second
-      [!mayfail][actual][dps]
-  accuracy increases success
-      [accuracy][dps]
-  expected weapon dps
-      [dps][expected]
   effect initialization test
       [effect][init]
   effect duration
@@ -588,6 +591,14 @@ All available test cases:
       [effect][vitamins]
   Death Effects
       [death][effect]
+  effective damage per second
+      [dps][effective]
+  effective vs actual damage per second
+      [!mayfail][actual][dps]
+  accuracy increases success
+      [accuracy][dps]
+  expected weapon dps
+      [dps][expected]
   worn enchantments
       [enchantments][items][worn]
   bionic enchantments
@@ -612,9 +623,15 @@ All available test cases:
       [encumbrance]
   EOC_teleport
       [eoc]
+  EOC_math_integration
+      [eoc][math_parser]
   EOC_transform_radius
       [eoc][timed_event]
   EOC_transform_line
+      [eoc][timed_event]
+  EOC_activity_finish
+      [eoc][timed_event]
+  EOC_activity_ongoing
       [eoc][timed_event]
   construct_event
       [event]
@@ -634,6 +651,8 @@ All available test cases:
       [balance][explosion][grenade][slow]
   grenade_vs_vehicle
       [balance][explosion][grenade]
+  basic_price_check
+      [npc][trade]
   faction_price_rules
       [factions][npc][trade]
   acid_field_expiry_on_map
@@ -730,96 +749,6 @@ All available test cases:
       [health]
   mapdata_examine
   examine_bush
-  item volume and weight
-      [iteminfo][volume][weight]
-  item material, category, description
-      [category][description][iteminfo][material]
-  item owner
-      [iteminfo][owner]
-  item requirements
-      [iteminfo][requirements]
-  item contents
-      [contents][iteminfo]
-  med_info
-      [iteminfo][med]
-  item price and barter value
-      [iteminfo][price]
-  item rigidity
-      [iteminfo][rigidity]
-  weapon attack ratings and moves
-      [iteminfo][weapon]
-  techniques when wielded
-      [iteminfo][techniques][weapon]
-  armor coverage, warmth, and encumbrance
-      [armor][coverage][iteminfo]
-  armor rigidity
-      [armor][coverage][iteminfo]
-  armor fit and sizing
-      [armor][fit][iteminfo]
-  armor_stats
-      [armor][protection]
-  armor protection
-      [armor][iteminfo][protection]
-  book info
-      [book][iteminfo]
-  gun or other ranged weapon attributes
-      [gun][iteminfo][weapon]
-  gun armor piercing, dispersion and other stats
-      [gun][iteminfo][misc]
-  gunmod info
-      [gunmod][iteminfo]
-  ammunition
-      [ammo][iteminfo]
-  nutrients in food
-      [food][iteminfo]
-  food freshness and lifetime
-      [food][iteminfo]
-  basic food info
-      [food][iteminfo]
-  food character is allergic to
-      [allergy][food][iteminfo]
-  food with hidden poison or hallucinogen
-      [food][hallu][iteminfo][poison]
-  food that is made of human flesh
-      [cannibal][food][iteminfo]
-  item conductivity
-      [conductivity][iteminfo]
-  list of item qualities
-      [iteminfo][quality]
-  list of item actions
-      [action][iteminfo]
-  tool info
-      [iteminfo][tool]
-  bionic info
-      [bionic][iteminfo]
-  repairable and with what tools
-      [iteminfo][repair]
-  disassembly time and yield
-      [disassembly][iteminfo]
-  item description flags
-      [flags][iteminfo]
-  show available recipes with item as an ingredient
-      [iteminfo][recipes]
-  pocket info for a simple container
-      [container][iteminfo][pocket]
-  pocket info units - imperial or metric
-      [iteminfo][pocket][units]
-  pocket info for a multi-pocket item
-      [iteminfo][multiple][pocket]
-  ammo restriction info
-      [ammo_restriction][iteminfo]
-  vol_to_info
-      [iteminfo][volume]
-  weight_to_info
-      [iteminfo][weight]
-  final info
-      [final][iteminfo]
-  Armor values preserved after copy-from
-      [armor][iteminfo][protection]
-  item sizing display
-      [display_name][item][iteminfo][sizing]
-  display name includes item contents
-      [contents][display_name][item]
   auto pickup should recognize container content
       [autopickup][item]
   auto pickup should improve your life
@@ -911,6 +840,9 @@ All available test cases:
       [item][pocket]
   bag with restrictions and nested bag doesn't fit too large items
       [item][pocket]
+  pocket_leak
+  correct amounts of an item spawn inside a container
+      [item_spawn]
   casings_are_stackable
       [item]
   item_volume
@@ -947,6 +879,8 @@ All available test cases:
       [armor][item]
   rigid_splint_compliance
       [armor][item]
+  item_single_type_contents
+      [item]
   food with hidden effects
       [hidden][item][tname]
   items with a temperature flag
@@ -967,6 +901,8 @@ All available test cases:
       [damage][health][item][tname]
   weapon fouling
       [dirt][fouling][item][tname]
+  molle_vest_additional_pockets
+      [item][tname]
   nested_items_tname
       [item][tname]
   item name pluralization
@@ -977,6 +913,96 @@ All available test cases:
       [blood][item][type_name]
   corpse item
       [corpse][item][type_name]
+  item volume and weight
+      [iteminfo][volume][weight]
+  item material, category, description
+      [category][description][iteminfo][material]
+  item owner
+      [iteminfo][owner]
+  item requirements
+      [iteminfo][requirements]
+  item contents
+      [contents][iteminfo]
+  med_info
+      [iteminfo][med]
+  item price and barter value
+      [iteminfo][price]
+  item rigidity
+      [iteminfo][rigidity]
+  weapon attack ratings and moves
+      [iteminfo][weapon]
+  techniques when wielded
+      [iteminfo][techniques][weapon]
+  armor coverage, warmth, and encumbrance
+      [armor][coverage][iteminfo]
+  armor rigidity
+      [armor][coverage][iteminfo]
+  armor fit and sizing
+      [armor][fit][iteminfo]
+  armor_stats
+      [armor][protection]
+  armor protection
+      [armor][iteminfo][protection]
+  book info
+      [book][iteminfo]
+  gun or other ranged weapon attributes
+      [gun][iteminfo][weapon]
+  gun armor piercing, dispersion and other stats
+      [gun][iteminfo][misc]
+  gunmod info
+      [gunmod][iteminfo]
+  ammunition
+      [ammo][iteminfo]
+  nutrients in food
+      [food][iteminfo]
+  food freshness and lifetime
+      [food][iteminfo]
+  basic food info
+      [food][iteminfo]
+  food character is allergic to
+      [allergy][food][iteminfo]
+  food with hidden poison or hallucinogen
+      [food][hallu][iteminfo][poison]
+  food that is made of human flesh
+      [cannibal][food][iteminfo]
+  item conductivity
+      [conductivity][iteminfo]
+  list of item qualities
+      [iteminfo][quality]
+  list of item actions
+      [action][iteminfo]
+  tool info
+      [iteminfo][tool]
+  bionic info
+      [bionic][iteminfo]
+  repairable and with what tools
+      [iteminfo][repair]
+  disassembly time and yield
+      [disassembly][iteminfo]
+  item description flags
+      [flags][iteminfo]
+  show available recipes with item as an ingredient
+      [iteminfo][recipes]
+  pocket info for a simple container
+      [container][iteminfo][pocket]
+  pocket info units - imperial or metric
+      [iteminfo][pocket][units]
+  pocket info for a multi-pocket item
+      [iteminfo][multiple][pocket]
+  ammo restriction info
+      [ammo_restriction][iteminfo]
+  vol_to_info
+      [iteminfo][volume]
+  weight_to_info
+      [iteminfo][weight]
+  final info
+      [final][iteminfo]
+  Armor values preserved after copy-from
+      [armor][iteminfo][protection]
+  item sizing display
+      [display_name][item][iteminfo][sizing]
+  display name includes item contents
+      [contents][display_name][item]
   manhack
       [iuse_actor][manhack]
   tool transform when activated
@@ -1106,11 +1132,6 @@ All available test cases:
       [effect][magic][recover_energy][spell]
   make_static_macro_test
       [make_static_macro]
-  connects_to
-      [connects][mapgen]
-  mapgen_place_vehicles
-  mapgen_remove_npcs
-  mapgen_remove_vehicles
   mx_minefield real spawn
       [!mayfail][map_extra][overmap]
   mx_minefield theoretical spawn
@@ -1151,12 +1172,23 @@ All available test cases:
   map_bounds_checking
   tinymap_bounds_checking
   place_player_can_safely_move_multiple_submaps
+  inactive_container_with_active_contents
+      [active_item][map]
+  milk_rotting
+      [active_item][map]
+  active_monster_drops
+      [active_item][map]
   map_test_case_common
       [map_test_case]
   map_test_case_transform_consistency
       [map_test_case]
   map_test_case_transform_non_square
       [map_test_case]
+  connects_to
+      [connects][mapgen]
+  mapgen_place_vehicles
+  mapgen_remove_npcs
+  mapgen_remove_vehicles
   martial arts
       [martial_arts]
   Martial art required weapon categories
@@ -1167,8 +1199,10 @@ All available test cases:
       [material]
   Glass portion breakability
       [material][slow]
-  fast_floor
-      [math]
+  math_parser_parsing
+      [math_parser]
+  math_parser_dialogue_integration
+      [math_parser]
   mdarray_default_size_sensible
       [mdarray]
   monster::get_hit_base
@@ -1191,6 +1225,10 @@ All available test cases:
       [dodge][melee][player][stamina]
   Charcter can dodge
   Incapacited character can't dodge
+  Melee skill training caps
+      [melee][melee_training_cap][skill]
+  Damage type effectiveness vs. monster resistance
+      [damage][melee]
   memorials
       [memorial]
   convert_legacy_memorial_log
@@ -1267,6 +1305,8 @@ All available test cases:
       [reachability][vision]
   monster_throwing_sanity_test
       [balance][throwing]
+  Mattack dialog condition test
+      [mattack]
   monster_speed_square
       [speed]
   monster_speed_trig
@@ -1329,6 +1369,8 @@ All available test cases:
       [mutations][strongest]
   Having all pre-threshold mutations gives a sensible threshold breach power
       [breach][mutations]
+  Mutation/starting trait interactions
+      [mutations]
   Scout and Topographagnosia traits affect overmap sight range
       [mutations][overmap]
   The various type of triggers work
@@ -1349,11 +1391,15 @@ All available test cases:
       [npc_attack]
   npc_blacklist
       [npc][trade]
-  npc_shopkeeper_item_groups
-      [npc][trade]
   npc_shop_cons_rates
       [npc][trade]
+  npc_shopkeeper_item_groups
+      [npc][trade]
   npc_talk_start
+      [npc_talk]
+  npc_talk_failures
+      [npc_talk]
+  npc_talk_failures_topic
       [npc_talk]
   npc_talk_describe_mission
       [npc_talk]
@@ -1490,6 +1536,8 @@ All available test cases:
       [gun][slow]
   shot_features_with_choke
       [gun][slow]
+  shot_custom_damage_type
+      [gun][slow]
   targeting_graph_linear_distribution
       [random][targeting_graph]
   targeting_graph_simple_limb_distribution
@@ -1528,6 +1576,20 @@ All available test cases:
       [blueprint][recipe]
   blueprint_autocalc_with_components
       [blueprint][recipe]
+  reload_magazine
+      [item][item_location][magazine][reload][visitable]
+  reload_revolver
+      [item][item_location][reload][visitable]
+  revolver_reload_option
+      [gun][reload][reload_option]
+  magazine_reload_option
+      [gun][reload][reload_option]
+  belt_reload_option
+      [gun][reload][reload_option]
+  canteen_reload_option
+      [liquid][reload][reload_option]
+  reload_from_inventory_times
+      [balance][inventory][reload]
   reload_magazines
       [reload]
   reload_gun_with_casings
@@ -1550,20 +1612,6 @@ All available test cases:
       [gun][reload]
   reload_liquid_container
       [liquid][reload]
-  reload_magazine
-      [item][item_location][magazine][reload][visitable]
-  reload_revolver
-      [item][item_location][reload][visitable]
-  revolver_reload_option
-      [gun][reload][reload_option]
-  magazine_reload_option
-      [gun][reload][reload_option]
-  belt_reload_option
-      [gun][reload][reload_option]
-  canteen_reload_option
-      [liquid][reload][reload_option]
-  reload_from_inventory_times
-      [balance][inventory][reload]
   simple_requirements_dont_multiply
       [requirement]
   survivor_telescope_inspired_example
@@ -1690,6 +1738,8 @@ All available test cases:
       [load][submap]
   submap_terrain_rle_load
       [load][submap]
+  submap_terrain_load_invalid_ter_ids_as_t_dirt
+      [load][submap]
   submap_furniture_load
       [load][submap]
   submap_trap_load
@@ -1740,16 +1790,16 @@ All available test cases:
       [sun]
   noon_rises_towards_summer_solsitice_and_falls_towards_winter
       [sun]
+  temp_crafting_inv_test_amount
+      [crafting][inventory]
+  temp_crafting_inv_test_quality
+      [crafting][inventory]
   Item spawns with right thermal attributes
       [temperature]
   Rate of temperature change
       [temperature]
   Temperature controlled location
       [temperature]
-  temp_crafting_inv_test_amount
-      [crafting][inventory]
-  temp_crafting_inv_test_quality
-      [crafting][inventory]
   random_snippet_with_small_seed
       [rng][text_snippets]
   throwing distance test
@@ -1766,12 +1816,6 @@ All available test cases:
       [quality][tool]
   battery-powered tool qualities
       [battery][quality][tool]
-  translations_sanity_test
-      [translations]
-  translations_macro_string_stability
-      [translations]
-  translations_macro_char_address
-      [translations]
   TranslationDocument loads valid MO
       [translations]
   TranslationDocument rejects invalid MO
@@ -1791,6 +1835,12 @@ All available test cases:
   TranslationPluralRulesEvaluator
       [translations]
   TranslationManager translates plural messages
+      [translations]
+  translations_sanity_test
+      [translations]
+  translations_macro_string_stability
+      [translations]
+  translations_macro_char_address
       [translations]
   try_parse_int_simple_parsing - int
       [try_parse_integer]
@@ -1812,6 +1862,8 @@ All available test cases:
       [units]
   energy parsing from JSON
       [units]
+  power parsing from JSON
+      [units]
   time_duration parsing from JSON
       [units]
   convert_length
@@ -1827,6 +1879,8 @@ All available test cases:
   angles_to_trig_functions
   rounding
   Temperatures
+      [temperature]
+  Temperature delta
       [temperature]
   Specific energy
       [temperature]
@@ -1883,6 +1937,8 @@ All available test cases:
       [vehicle]
   vehicle power with reactor
       [power][vehicle]
+  power loss to cables
+      [power][vehicle]
   Solar power
       [power][vehicle]
   Daily solar power
@@ -1919,7 +1975,7 @@ All available test cases:
       [item][vehicle]
   power_cable_stretch_disconnect
   Racking and unracking tests
-      [vehicle]
+      [bikerack][vehicle]
   vehicle_turret
       [gun][magazine][vehicle]
   vision_daylight
@@ -1956,6 +2012,8 @@ All available test cases:
       [shadowcasting][vehicle][vision]
   vision_vehicle_camera
       [shadowcasting][vehicle][vision]
+  vision_vehicle_camera_skew
+      [shadowcasting][vehicle][vehicle_fake][vision]
   vision_moncam_invalidation
       [moncam][shadowcasting][vision]
   vision_bright_source
@@ -1967,6 +2025,8 @@ All available test cases:
   inventory_remove_invalidates_binning_cache
       [inventory][visitable]
   visitable_summation
+  avatar diving
+      [diving]
   weakpoint_basic
       [monster][weakpoint]
   weakpoint_practice
@@ -2063,6 +2123,6 @@ All available test cases:
       [wield]
   zones_custom
       [zones]
-983 test cases
+1014 test cases
 ```
 </details>
