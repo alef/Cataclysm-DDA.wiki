@@ -2132,3 +2132,5 @@ All available test cases:
 `sudo service dbus start`
 
 `eval $(dbus-launch --sh-syntax)`
+
+`ENABLE_JOYSTICK` = `false`
