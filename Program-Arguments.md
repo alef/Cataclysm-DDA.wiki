@@ -2140,3 +2140,13 @@ All available test cases:
 `eval $(dbus-launch --sh-syntax)`
 
 `options.json` : `ENABLE_JOYSTICK` = `false`
+
+## Debug from vscode into WSL: Ubuntu-22.04 via gdbserver
+```
+...
+"MIMode": "gdb",
+"request": "launch",
+"miDebuggerServerAddress": "localhost:port",
+"useExtendedRemote": true,
+...
+```
