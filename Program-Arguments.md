@@ -2127,10 +2127,16 @@ All available test cases:
 ```
 </details>
 
+# Avoid trashing NTFS through plan9
+
+`mkdir -P /usr/local/build/linux-tiles-sounds-x64`
+
+`mount --bind /usr/local/build/linux-tiles-sounds-x64 out/build/linux-tiles-sounds-x64`
+
 # WLSg
 
 `sudo service dbus start`
 
 `eval $(dbus-launch --sh-syntax)`
 
-`ENABLE_JOYSTICK` = `false`
+`options.json` : `ENABLE_JOYSTICK` = `false`
