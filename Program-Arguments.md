@@ -153,51 +153,55 @@ All available test cases:
       [activity_tracker]
   activity_tracker_string_representation
       [activity_tracker]
-  hardcoded and json addictions
+  hardcoded_and_json_addictions
       [addiction]
-  check caffeine addiction effects
+  check_caffeine_addiction_effects
       [addiction]
-  check nicotine addiction effects
+  check_nicotine_addiction_effects
       [addiction]
-  check alcohol addiction effects
+  check_alcohol_addiction_effects
       [addiction]
-  check diazepam addiction effects
+  check_diazepam_addiction_effects
       [addiction]
-  check opiate addiction effects
+  check_opiate_addiction_effects
       [addiction]
-  check amphetamine addiction effects
+  check_amphetamine_addiction_effects
       [addiction]
-  check cocaine addiction effects
+  check_cocaine_addiction_effects
       [addiction]
-  check crack addiction effects
+  check_crack_addiction_effects
       [addiction]
-  check mutagen addiction effects
+  check_mutagen_addiction_effects
       [addiction]
-  check marloss addiction effects
+  check_marloss_addiction_effects
+      [addiction]
+  check_that_items_can_inflict_multiple_addictions
       [addiction]
   find_cycles_small
   find_cycles
-  ammo_set items with MAGAZINE pockets
+  ammo_set_items_with_MAGAZINE_pockets
       [ammo][ammo_set][magazine]
-  ammo_set items with MAGAZINE_WELL pockets with magazine
+  ammo_set_items_with_MAGAZINE_WELL_pockets_with_magazine
       [ammo][ammo_set][magazine]
-  ammo_set items with MAGAZINE_WELL pockets without magazine
+  ammo_set_items_with_MAGAZINE_WELL_pockets_without_magazine
       [ammo][ammo_set][magazine]
-  ammo_set items with CONTAINER pockets
+  ammo_set_items_with_CONTAINER_pockets
       [ammo][ammo_set][magazine]
-  ammo types
+  ammo_types
       [ammo][ammo_types]
-  ammo default
+  ammo_default
       [ammo][ammo_default]
-  barrel test
+  barrel_test
       [ammo][weapon]
+  battery_energy_test
+      [ammo][energy][item]
   archery_damage_thresholds
       [archery][balance]
-  battery tool mod test
+  battery_tool_mod_test
       [battery][mod]
-  battery and tool properties
+  battery_and_tool_properties
       [battery][properties][tool]
-  installing battery in tool
+  installing_battery_in_tool
       [battery][install][tool]
   behavior_tree
       [behavior]
@@ -211,37 +215,37 @@ All available test cases:
       [behavior][monster]
   check_monster_behavior_tree_theoretical_absorb
       [behavior][monster]
-  Bionic power capacity
+  Bionic_power_capacity
       [bionics][power]
-  bionic UIDs
+  bionic_UIDs
       [bionics]
-  bionic weapons
+  bionic_weapons
       [bionics][item][weapon]
-  included bionics
+  included_bionics
       [bionics]
-  fueled bionics
+  fueled_bionics
       [bionics][item]
   time_duration_to_string
       [calendar]
   time_duration_to_string_eternal_season
       [calendar]
-  base cardio
+  base_cardio
       [base][cardio]
-  cardio is and isn't affected by certain traits
+  cardio_is_and_is_not_affected_by_certain_traits
       [cardio][traits]
-  cardio affects stamina regeneration
+  cardio_affects_stamina_regeneration
       [cardio][stamina]
-  cardio affects weariness
+  cardio_affects_weariness
       [cardio][weariness]
-  cardio is affected by activity level each day
+  cardio_is_affected_by_activity_level_each_day
       [activity][cardio]
-  cardio isn't affected by character height
+  cardio_is_not_affected_by_character_height
       [cardio][height]
-  cardio is affected by character weight
+  cardio_is_affected_by_character_weight
       [cardio][weight]
-  cardio is affected by character health
+  cardio_is_affected_by_character_health
       [cardio][health]
-  cardio is affected by athletics skill
+  cardio_is_affected_by_athletics_skill
       [athletics][cardio]
   cartesian_product
   string_starts_with
@@ -299,126 +303,128 @@ All available test cases:
       [catacharset]
   utf8_view
       [catacharset]
-  body mass index determines weight description
+  body_mass_index_determines_weight_description
       [biometrics][bmi][weight]
-  stored kcal ratio influences body mass index
+  stored_kcal_ratio_influences_body_mass_index
       [biometrics][bmi][kcal]
-  body mass index determines maximum healthiness
+  body_mass_index_determines_maximum_healthiness
       [biometrics][bmi][max]
-  character height should increase with their body size
+  character_height_should_increase_with_their_body_size
       [biometrics][height][mutation]
-  default character (175 cm) bodyweights at various BMIs
+  default_character_175_cm_bodyweights_at_various_BMIs
       [biometrics][bodyweight]
-  character's weight should increase with their body size and BMI
+  character_weight_should_increase_with_their_body_size_and_BMI
       [biometrics][bodyweight][mutation]
-  riding various creatures at various sizes
+  riding_various_creatures_at_various_sizes
       [avatar][bodyweight]
-  activity levels and calories in daily diary
+  activity_levels_and_calories_in_daily_diary
       [activity][avatar][biometrics][diary]
-  mutations may affect character metabolic rate
+  mutations_may_affect_character_metabolic_rate
       [biometrics][metabolism]
-  basal metabolic rate with various size and metabolism
+  basal_metabolic_rate_with_various_size_and_metabolism
       [biometrics][bmr]
-  body mass effect on speed
+  body_mass_effect_on_speed
       [bmi][speed]
-  cannot eat non-comestible
+  cannot_eat_non-comestible
       [can_eat][edible_rating][nonfood][will_eat]
-  cannot eat dirty food
+  cannot_eat_dirty_food
       [can_eat][dirty][edible_rating]
-  who can eat while underwater
+  who_can_eat_while_underwater
       [can_eat][edible_rating][underwater]
-  when frozen food can be eaten
+  when_frozen_food_can_be_eaten
       [can_eat][edible_rating][frozen]
-  who can eat inedible animal food
+  who_can_eat_inedible_animal_food
       [animal][can_eat][edible_rating][inedible]
-  what herbivores can eat
+  what_herbivores_can_eat
       [can_eat][edible_rating][herbivore]
-  what carnivores can eat
+  what_carnivores_can_eat
       [can_eat][carnivore][edible_rating]
-  what you can eat with a mycus dependency
+  what_you_can_eat_with_a_mycus_dependency
       [can_eat][edible_rating][mycus]
-  what you can drink with a proboscis
+  what_you_can_drink_with_a_proboscis
       [can_eat][edible_rating][proboscis]
-  can eat with nausea
+  can_eat_with_nausea
       [edible_rating][nausea][will_eat]
-  can eat with allergies
+  can_eat_with_allergies
       [allergy][edible_rating][will_eat]
-  who will eat rotten food
+  who_will_eat_rotten_food
       [edible_rating][rotten][will_eat]
-  who will eat cooked human flesh
+  who_will_eat_cooked_human_flesh
       [cannibal][edible_rating][will_eat]
-  character body part exposure
+  character_body_part_exposure
       [bodypart][char][exposure]
-  baseline healing rate with no healing traits
+  baseline_healing_rate_with_no_healing_traits
       [baseline][heal]
-  traits and mutations affecting healing rate
+  traits_and_mutations_affecting_healing_rate
       [heal][mutation][trait]
-  health effects on healing rate
+  health_effects_on_healing_rate
       [heal][health]
-  healing_rate_medicine with bandages and/or disinfectant
+  healing_rate_medicine_with_bandages_and/or_disinfectant
       [bandage][disinfect][heal]
-  light and fine_detail_vision_mod
+  light_and_fine_detail_vision_mod
       [character][light][sight][vision]
-  character sight limits
+  npc_light_and_fine_detail_vision_mod
+      [character][light][npc][sight][vision]
+  character_sight_limits
       [character][sight][vision]
-  ursine vision
+  ursine_vision
       [character][ursine][vision]
-  stamina movement cost modifier
+  stamina_movement_cost_modifier
       [cost][stamina]
-  modify character stamina
+  modify_character_stamina
       [modify][stamina]
-  stamina burn for movement
+  stamina_burn_for_movement
       [burn][move][stamina]
-  burning stamina when overburdened may cause pain
+  burning_stamina_when_overburdened_may_cause_pain
       [burn][pain][stamina]
-  stamina regeneration rate
+  stamina_regeneration_rate
       [regen][stamina][update]
-  stamina regen in different movement modes
+  stamina_regen_in_different_movement_modes
       [mode][regen][stamina][update]
-  stamina regen with mouth encumbrance
+  stamina_regen_with_mouth_encumbrance
       [encumbrance][regen][stamina][update]
-  suffering from albinism
+  suffering_from_albinism
       [albino][char][suffer]
-  suffering from sunburn
+  suffering_from_sunburn
       [char][suffer][sunburn]
-  suffering from asphyxiation
-      [char][oxygen][suffer]
+  suffering_from_asphyxiation
+      [char][grab][oxygen][suffer]
   char_validity_check
-  Basic limb score test
+  Basic_limb_score_test
       [character][encumbrance]
-  Basic character modifier test
+  Basic_character_modifier_test
       [character][encumbrance]
-  Body part armor vs. damage
+  Body_part_armor_vs_damage
       [character]
-  Mutation armor vs. damage
+  Mutation_armor_vs_damage
       [character][mutation]
-  Multi-limbscore modifiers
+  Multi-limbscore_modifiers
       [character]
-  Slip prevention modifier / weighted-list multi-score modifiers
+  Slip_prevention_modifier_/_weighted-list_multi-score_modifiers
       [character]
-  Weighted limb types
+  Weighted_limb_types
       [character]
-  zone unloading ammo belts
+  zone_unloading_ammo_belts
       [activities][ammo_belt][items][unload][zones]
-  zone sorting comestibles 
+  zone_sorting_comestibles_
       [activities][food][items][zones]
-  colony basics
+  colony_basics
       [colony]
-  colony insert and erase
+  colony_insert_and_erase
       [colony]
-  colony range erase
+  colony_range_erase
       [colony]
-  colony sort
+  colony_sort
       [colony]
-  colony insertion methods
+  colony_insertion_methods
       [colony]
-  colony perfect forwarding
+  colony_perfect_forwarding
       [colony]
-  colony emplace
+  colony_emplace
       [colony]
-  colony group size and capacity
+  colony_group_size_and_capacity
       [colony]
-  colony splice
+  colony_splice
       [colony]
   comestible_health_bounds
       [comestible]
@@ -426,25 +432,25 @@ All available test cases:
       [recipe]
   cooked_veggies_get_correct_calorie_prediction
       [recipe]
-  effective food volume and satiety
+  effective_food_volume_and_satiety
       [character][food][satiety]
-  food satiety bar
+  food_satiety_bar
       [character][food][satiety]
-  walls should be unconnected without nearby walls
+  walls_should_be_unconnected_without_nearby_walls
       [connects][multitile]
-  walls should connect to walls as end pieces
+  walls_should_connect_to_walls_as_end_pieces
       [connects][multitile]
-  walls should connect to walls as corners
+  walls_should_connect_to_walls_as_corners
       [connects][multitile]
-  walls should connect to walls as edges
+  walls_should_connect_to_walls_as_edges
       [connects][multitile]
-  walls should connect to walls as t-connections and fully
+  walls_should_connect_to_walls_as_t-connections_and_fully
       [connects][multitile]
-  windows should connect to walls and rotate to indoor floor
+  windows_should_connect_to_walls_and_rotate_to_indoor_floor
       [multitile][rotates]
-  unconnected windows rotate to indoor floor
+  unconnected_windows_rotate_to_indoor_floor
       [multitile][rotates]
-  characters with no mutations take at least 1 second to consume comestibles
+  characters_with_no_mutations_take_at_least_1_second_to_consume_comestibles
       [character][food][item][time]
   coordinate_strings
       [coords][point]
@@ -462,15 +468,17 @@ All available test cases:
       [coords][point]
   coord_point_midpoint
       [coords][point]
-  Infections from filthy clothing
+  Infections_from_filthy_clothing
       [coverage]
-  Melee coverage vs. melee damage
+  Melee_coverage_vs_melee_damage
       [coverage][damage][melee]
-  Ranged coverage vs. bullet
+  Ranged_coverage_vs_bullet
       [coverage][ranged]
-  Proportional armor material resistances
+  Proportional_armor_material_resistances
       [material]
-  Ghost ablative vest
+  Ghost_ablative_vest
+      [coverage]
+  Off_Limb_Ghost_ablative_vest
       [coverage]
   recipe_subset
   available_recipes
@@ -481,17 +489,17 @@ All available test cases:
       [crafting][proficiency]
   crafting_failure_rates_match_calculated
       [crafting][random]
-  UPS shows as a crafting component
+  UPS_shows_as_a_crafting_component
       [crafting][ups]
-  UPS modded tools
+  UPS_modded_tools
       [crafting][ups]
-  tools use charge to craft
+  tools_use_charge_to_craft
       [charge][crafting]
   tool_use
       [crafting][tool]
-  broken component
+  broken_component
       [component][crafting]
-  total crafting time with or without interruption
+  total_crafting_time_with_or_without_interruption
       [crafting][resume][time]
   crafting_skill_gain
       [crafting][skill][slow]
@@ -499,23 +507,25 @@ All available test cases:
       [crafting][proficiency]
   partial_proficiency_mitigation
       [crafting][proficiency]
-  prompt for liquid containers - crafting 1 makeshift funnel
+  prompt_for_liquid_containers_-_crafting_1_makeshift_funnel
       [crafting]
-  prompt for liquid containers - batch crafting 3 makeshift funnels
+  prompt_for_liquid_containers_-_batch_crafting_3_makeshift_funnels
       [crafting]
-  Unloading non-empty components
+  Unloading_non-empty_components
       [crafting]
-  Warn when using favorited component
+  Warn_when_using_favorited_component
       [crafting]
-  recipe byproducts and byproduct groups
+  recipe_byproducts_and_byproduct_groups
       [crafting][recipes]
-  tools with charges as components
+  tools_with_charges_as_components
       [crafting]
-  recipes inherit rot of components properly
+  recipes_inherit_rot_of_components_properly
       [crafting][rot]
-  character add_effect
+  variant_crafting_recipes
+      [crafting][slow]
+  character_add_effect
       [add][character][creature][effect]
-  monster add_effect
+  monster_add_effect
       [add][creature][effect][monster]
   remove_effect
       [creature][effect][remove]
@@ -523,19 +533,19 @@ All available test cases:
       [creature][effect][has]
   has_effect_with_flag
       [creature][effect][flag][has]
-  monster is_immune_effect
+  monster_is_immune_effect
       [creature][effect][immune][monster]
-  character is_immune_effect
+  character_is_immune_effect
       [character][creature][effect][immune]
-  creature effect reistance
+  creature_effect_reistance
       [creature][effect][resist]
   creature_in_field
       [field][monster]
-  Check distribution of attacks to body parts for attackers who can't attack
-    upper limbs.
+  Check_distribution_of_attacks_to_body_parts_for_attackers_who_can_not_attack-
+    _upper_limbs
       [anatomy]
-  Check distribution of attacks to body parts for attackers who can attack
-    upper limbs.
+  Check_distribution_of_attacks_to_body_parts_for_attackers_who_can_attack_upp-
+    er_limbs
       [anatomy]
   body_part_sorting_all
       [bodypart]
@@ -549,67 +559,73 @@ All available test cases:
       [cube_direction]
   cube_direction_subtract_int
       [cube_direction]
-  Damage indicator thresholds
+  Damage_indicator_thresholds
       [damage_level][item]
-  Degradation on spawned items
+  only_degrade_items_with_defined_degradation
       [degradation][item]
-  Items that get damaged gain degradation
+  Degradation_on_spawned_items
       [degradation][item]
-  Repairing degraded items
+  Items_that_get_damaged_gain_degradation
       [degradation][item]
-  Repairing items with specific requirements
+  Repairing_degraded_items
       [degradation][item]
-  Gun repair with degradation
+  Repairing_items_with_specific_requirements
+      [degradation][item]
+  Gun_repair_with_degradation
       [degradation][item]
   poisson_distribution
       [distribution]
-  effect initialization test
+  effect_initialization_test
       [effect][init]
-  effect duration
+  effect_duration
       [duration][effect]
-  effect intensity
+  effect_intensity
       [effect][intensity]
-  effect intensity removal
+  effect_intensity_removal
       [effect][intensity]
-  max effective intensity
+  max_effective_intensity
       [effect][intensity][max]
-  effect decay
+  effect_decay
       [decay][effect]
-  display short description
+  display_short_description
       [desc][effect]
-  effect display and speed name may vary with intensity
+  effect_display_and_speed_name_may_vary_with_intensity
       [disp_name][effect][intensity][speed_name]
-  effect permanence
+  effect_permanence
       [effect][permanent]
-  effect body part
+  effect_body_part
       [bodypart][effect]
-  effect modifiers
+  effect_modifiers
       [effect][modifier]
   bleed_effect_attribution
       [bleed][effect][monster]
-  Vitamin Effects
+  Vitamin_Effects
       [effect][vitamins]
-  Death Effects
+  Death_Effects
       [death][effect]
-  effective damage per second
+  effective_damage_per_second
       [dps][effective]
-  effective vs actual damage per second
+  effective_vs_actual_damage_per_second
       [!mayfail][actual][dps]
-  accuracy increases success
+  accuracy_increases_success
       [accuracy][dps]
-  expected weapon dps
+  expected_weapon_dps
       [dps][expected]
-  worn enchantments
+  worn_enchantments
       [enchantments][items][worn]
-  bionic enchantments
+  bionic_enchantments
       [bionics][enchantments]
-  mutation enchantments
+  mutation_enchantments
       [enchantments][mutations]
   regular_clothing_encumbrance
       [encumbrance]
   plate_encumbrance
       [encumbrance]
+  off_limb_ablative_encumbrance
+      [encumbrance]
   separate_layer_encumbrance
+      [encumbrance]
+  Complicated_with_split_layers_no_conflict
       [encumbrance]
   additional_pockets_encumbrance
       [encumbrance]
@@ -623,7 +639,13 @@ All available test cases:
       [encumbrance]
   EOC_teleport
       [eoc]
+  EOC_beta_elevate
+      [eoc]
   EOC_math_integration
+      [eoc][math_parser]
+  EOC_jmath
+      [eoc][math_parser]
+  EOC_diag_with_vars
       [eoc][math_parser]
   EOC_transform_radius
       [eoc][timed_event]
@@ -631,8 +653,70 @@ All available test cases:
       [eoc][timed_event]
   EOC_activity_finish
       [eoc][timed_event]
+  EOC_combat_mutator_test
+      [eoc]
+  EOC_alive_test
+      [eoc]
+  EOC_attack_test
+      [eoc]
+  EOC_context_test
+      [eoc][math_parser]
+  EOC_option_test
+      [eoc][math_parser]
+  EOC_mutator_test
+      [eoc][math_parser]
+  EOC_math_addiction
+      [eoc][math_parser]
+  EOC_math_armor
+      [eoc][math_parser]
+  EOC_math_field
+      [eoc][math_parser]
+  EOC_math_item
+      [eoc][math_parser]
+  EOC_math_proficiency
+      [eoc][math_parser]
+  EOC_math_spell
+      [eoc][math_parser]
+  EOC_mutation_test
+      [eoc][mutations]
+  EOC_monsters_nearby
+      [eoc][math_parser]
   EOC_activity_ongoing
       [eoc][timed_event]
+  EOC_stored_condition_test
+      [eoc]
+  dialogue_copy
+      [eoc]
+  EOC_meta_test
+      [eoc]
+  EOC_increment_var_var
+      [eoc]
+  EOC_string_var_var
+      [eoc]
+  EOC_run_with_test
+      [eoc]
+  EOC_run_until_test
+      [eoc]
+  EOC_run_with_test_expects
+      [eoc]
+  EOC_run_with_test_queue
+      [eoc]
+  EOC_run_inv_test
+      [eoc]
+  EOC_event_test
+      [eoc]
+  EOC_combat_event_test
+      [eoc]
+  EOC_spell_exp
+      [eoc]
+  EOC_recipe_test
+      [eoc]
+  EOC_map_test
+      [eoc]
+  EOC_martial_art_test
+      [eoc]
+  EOC_string_test
+      [eoc]
   construct_event
       [event]
   push_event_on_vector
@@ -651,6 +735,8 @@ All available test cases:
       [balance][explosion][grenade][slow]
   grenade_vs_vehicle
       [balance][explosion][grenade]
+  camp_calorie_counting
+      [camp]
   basic_price_check
       [npc][trade]
   faction_price_rules
@@ -661,25 +747,33 @@ All available test cases:
       [field]
   firebugs
       [field]
-  fd_acid falls down
+  fd_acid_falls_down
       [field]
-  fire spreading
+  fire_spreading
       [!mayfail][field]
-  fd_fire and fd_fire_vent test
+  fd_fire_and_fd_fire_vent_test
       [field]
-  wandering_field test
+  wandering_field_test
       [field]
-  radioactive field
+  radioactive_field
       [field]
-  fungal haze test
+  fungal_haze_test
       [field]
-  player_in_field test
+  player_in_field_test
       [field][player]
-  field API test
+  field_API_test
       [field]
-  avatar does healing
+  player_double_effect_field_test
+      [field][player]
+  player_single_effect_field_test_head
+      [field][player]
+  player_single_effect_field_test_torso
+      [field][player]
+  player_single_effect_field_test_all
+      [field][player]
+  avatar_does_healing
       [activity][avatar][firstaid]
-  npc does healing
+  npc_does_healing
       [activity][firstaid][npc]
   flat_set
       [flat_set]
@@ -695,35 +789,35 @@ All available test cases:
       [flat_set]
   focus
   fold-string
-  fun for non-food
+  fun_for_non-food
       [fun_for][nonfood]
-  fun for food eaten while sick
+  fun_for_food_eaten_while_sick
       [food][fun_for][sick]
-  fun for rotten food
+  fun_for_rotten_food
       [food][fun_for][rotten]
-  fun for cold food
+  fun_for_cold_food
       [cold][food][fun_for]
-  fun for melted food
+  fun_for_melted_food
       [food][fun_for][melted]
-  fun for cat food
+  fun_for_cat_food
       [cat][feline][food][fun_for]
-  fun for dog food
+  fun_for_dog_food
       [dog][food][fun_for][lupine]
-  fun for gourmand
+  fun_for_gourmand
       [food][fun_for][gourmand]
-  fun for food eaten too often
+  fun_for_food_eaten_too_often
       [food][fun_for][monotony]
-  fun for bionic bio taste blocker
+  fun_for_bionic_bio_taste_blocker
       [bionic][food][fun_for]
-  Fuel energy
+  Fuel_energy
       [energy]
-  doors should be able to open and close
+  doors_should_be_able_to_open_and_close
       [gates]
-  windows should be able to open and close
+  windows_should_be_able_to_open_and_close
       [gates]
-  doors and windows should make whoosh sound
+  doors_and_windows_should_make_whoosh_sound
       [gates]
-  character should lose moves when opening or closing doors or windows
+  character_should_lose_moves_when_opening_or_closing_doors_or_windows
       [gates]
   generic_factory_insert_convert_valid
       [generic_factory]
@@ -737,7 +831,7 @@ All available test cases:
       [generic_factory]
   string_ids_comparison
       [generic_factory][string_id]
-  Harvest drops from dissecting corpse
+  Harvest_drops_from_dissecting_corpse
       [harvest]
   point_hash_distribution
       [hash]
@@ -749,36 +843,42 @@ All available test cases:
       [health]
   mapdata_examine
   examine_bush
-  auto pickup should recognize container content
+  auto_pickup_should_recognize_container_content
       [autopickup][item]
-  auto pickup should improve your life
+  auto_pickup_should_improve_your_life
       [autopickup][item]
-  auto pickup should consider item rigidness and seal
+  auto_pickup_should_consider_item_rigidness_and_seal
       [autopickup][item]
-  auto pickup should respect volume and weight limits
+  auto_pickup_should_respect_volume_and_weight_limits
       [autopickup][item]
-  auto pickup should consider item ownership
+  auto_pickup_should_consider_item_ownership
       [autopickup][item]
-  auto pickup should not implicitly pickup corpses
+  auto_pickup_should_not_implicitly_pickup_corpses
       [autopickup][item]
   item_contents
-  overflow on combine
+  overflow_on_combine
       [item]
-  overflow test
+  overflow_test
+      [item]
+  overflow_test_into_parent_item
+      [item]
+  countdown_action_triggering
+      [item]
+  countdown_action_revert_to
       [item]
   truncate_spawn_when_items_dont_fit
       [item_group]
   spill_when_items_dont_fit
       [item_group]
-  spawn with default charges and with ammo
+  spawn_with_default_charges_and_with_ammo
       [item_group]
-  Item_modifier damages item
+  Item_modifier_damages_item
       [item_group]
-  Item_modifier gun fouling
+  Item_modifier_gun_fouling
       [item_group]
-  item_modifier modifies charges for item
+  item_modifier_modifies_charges_for_item
       [item_group]
-  Event-based item spawns do not spawn outside event
+  Event-based_item_spawns_do_not_spawn_outside_event
       [item_group]
   item_location_can_maintain_reference_despite_item_removal
       [item][item_location]
@@ -786,64 +886,68 @@ All available test cases:
       [item][item_location]
   item_in_container
       [item][item_location]
-  putting items into inventory with put_in or i_add
+  putting_items_into_inventory_with_put_in_or_i_add
       [inventory][pickup]
-  pickup m4 with a rope in a hiking backpack
+  pickup_m4_with_a_rope_in_a_hiking_backpack
       [container][pickup]
-  max item length
+  max_item_length
       [max_item_length][pocket]
-  max item volume
+  max_item_volume
       [max_item_volume][pocket]
-  max container volume
+  max_container_volume
       [max_contains_volume][pocket]
-  magazine with ammo restriction
+  magazine_with_ammo_restriction
       [ammo_restriction][magazine][pocket]
-  pocket with item flag restriction
+  pocket_with_item_flag_restriction
       [flag_restriction][pocket]
-  holster can contain one fitting item
+  holster_can_contain_one_fitting_item
       [holster][pocket]
-  pockets containing liquids
+  pockets_containing_liquids
       [liquid][pocket][watertight]
-  pockets containing gases
+  pockets_containing_gases
       [airtight][gas][pocket]
-  rigid and non-rigid or flexible pockets
+  rigid_and_non-rigid_or_flexible_pockets
       [flexible][pocket][rigid]
-  corpse can contain anything
+  corpse_can_contain_anything
       [corpse][pocket]
-  sealed containers
+  sealed_containers
       [pocket][seal]
-  when one pocket is better than another
+  when_one_pocket_is_better_than_another
       [better][pocket]
-  best pocket in item contents
+  best_pocket_in_item_contents
       [best][item][pocket]
-  pocket favorites allow or restrict items
+  pocket_favorites_allow_or_restrict_items
       [favorite][item][pocket]
-  pocket favorites allow or restrict containers
+  pocket_favorites_allow_or_restrict_containers
       [favorite][item][pocket]
-  character best pocket
+  character_best_pocket
       [best][character][pocket]
-  guns and gunmods
+  guns_and_gunmods
       [gunmod][pocket]
-  usb drives and software
+  usb_drives_and_software
       [pocket][software]
-  picking up items respects pocket autoinsert settings
+  picking_up_items_respects_pocket_autoinsert_settings
       [item][pocket]
-  multipocket liquid transfer test
+  multipocket_liquid_transfer_test
       [item][liquid][pocket]
-  full wallet spawn test
+  full_wallet_spawn_test
       [item][pocket]
-  best pocket for pocket-holster mix
+  best_pocket_for_pocket-holster_mix
       [item][pocket]
-  item cannot contain contents it already has
+  item_cannot_contain_contents_it_already_has
       [item][pocket]
-  Sawed off fits in large holster
+  Sawed_off_fits_in_large_holster
       [item][pocket]
-  bag with restrictions and nested bag doesn't fit too large items
+  bag_with_restrictions_and_nested_bag_does_not_fit_too_large_items
       [item][pocket]
   pocket_leak
-  correct amounts of an item spawn inside a container
+  auto_whitelist
+      [item][item_spawn][pocket]
+  pocket_mods
+      [gunmod][pocket][toolmod]
+  correct_amounts_of_an_item_spawn_inside_a_container
       [item_spawn]
-  casings_are_stackable
+  non-solid-comestibles-are-stackable
       [item]
   item_volume
       [item]
@@ -855,17 +959,17 @@ All available test cases:
       [item]
   stacking_over_time
       [item]
-  liquids at different temperatures
+  liquids_at_different_temperatures
       [combine][item][stack][temperature]
-  item length sanity check
+  item_length_sanity_check
       [item]
-  corpse length sanity check
+  corpse_length_sanity_check
       [item]
-  items spawn in their default containers
+  items_spawn_in_their_default_containers
       [item]
-  item variables round-trip accurately
+  item_variables_round-trip_accurately
       [item]
-  water affect items while swimming check
+  water_affect_items_while_swimming_check
       [item][swimming][water]
   item_material_density_sanity_check
       [item]
@@ -881,131 +985,139 @@ All available test cases:
       [armor][item]
   item_single_type_contents
       [item]
-  food with hidden effects
+  item_nested_contents
+      [item]
+  item_rotten_contents
+      [item]
+  tick_action_triggering
+      [item]
+  food_with_hidden_effects
       [hidden][item][tname]
-  items with a temperature flag
+  items_with_a_temperature_flag
       [item][temperature][tname]
-  wet item
+  wet_item
       [item][tname][wet]
-  filthy item
+  filthy_item
       [filthy][item][tname]
-  diamond item
+  diamond_item
       [diamond][item][tname]
-  truncated item name
+  truncated_item_name
       [item][tname][truncate]
-  engine displacement volume
+  engine_displacement_volume
       [engine][item][tname]
-  wheel diameter
+  wheel_diameter
       [item][tname][wheel]
-  item health or damage bar
+  item_health_or_damage_bar
       [damage][health][item][tname]
-  weapon fouling
+  weapon_fouling
       [dirt][fouling][item][tname]
   molle_vest_additional_pockets
       [item][tname]
   nested_items_tname
       [item][tname]
-  item name pluralization
+  item_name_pluralization
       [item][plural][type_name]
-  custom named item
+  custom_named_item
       [item][named][type_name]
-  blood item
+  blood_item
       [blood][item][type_name]
-  corpse item
+  corpse_item
       [corpse][item][type_name]
-  item volume and weight
+  item_volume_and_weight
       [iteminfo][volume][weight]
-  item material, category, description
+  item_material_category_description
       [category][description][iteminfo][material]
-  item owner
+  item_owner
       [iteminfo][owner]
-  item requirements
+  item_requirements
       [iteminfo][requirements]
-  item contents
+  iteminfo_contents
       [contents][iteminfo]
   med_info
       [iteminfo][med]
-  item price and barter value
+  item_price_and_barter_value
       [iteminfo][price]
-  item rigidity
+  item_rigidity
       [iteminfo][rigidity]
-  weapon attack ratings and moves
+  weapon_attack_ratings_and_moves
       [iteminfo][weapon]
-  techniques when wielded
+  techniques_when_wielded
       [iteminfo][techniques][weapon]
-  armor coverage, warmth, and encumbrance
+  armor_coverage_warmth_and_encumbrance
       [armor][coverage][iteminfo]
-  armor rigidity
+  armor_rigidity
       [armor][coverage][iteminfo]
-  armor fit and sizing
+  armor_fit_and_sizing
       [armor][fit][iteminfo]
   armor_stats
       [armor][protection]
-  armor protection
+  armor_protection
       [armor][iteminfo][protection]
-  book info
+  book_info
       [book][iteminfo]
-  gun or other ranged weapon attributes
+  gun_or_other_ranged_weapon_attributes
       [gun][iteminfo][weapon]
-  gun armor piercing, dispersion and other stats
+  gun_armor_piercing_dispersion_and_other_stats
       [gun][iteminfo][misc]
-  gunmod info
+  gunmod_info
       [gunmod][iteminfo]
   ammunition
       [ammo][iteminfo]
-  nutrients in food
+  nutrients_in_food
       [food][iteminfo]
-  food freshness and lifetime
+  food_freshness_and_lifetime
       [food][iteminfo]
-  basic food info
+  basic_food_info
       [food][iteminfo]
-  food character is allergic to
+  food_character_is_allergic_to
       [allergy][food][iteminfo]
-  food with hidden poison or hallucinogen
+  food_with_hidden_poison_or_hallucinogen
       [food][hallu][iteminfo][poison]
-  food that is made of human flesh
+  food_that_is_made_of_human_flesh
       [cannibal][food][iteminfo]
-  item conductivity
+  item_conductivity
       [conductivity][iteminfo]
-  list of item qualities
+  list_of_item_qualities
       [iteminfo][quality]
-  list of item actions
+  list_of_item_actions
       [action][iteminfo]
-  tool info
+  tool_info
       [iteminfo][tool]
-  bionic info
+  bionic_info
       [bionic][iteminfo]
-  repairable and with what tools
+  repairable_and_with_what_tools
       [iteminfo][repair]
-  disassembly time and yield
+  disassembly_time_and_yield
       [disassembly][iteminfo]
-  item description flags
+  item_description_flags
       [flags][iteminfo]
-  show available recipes with item as an ingredient
+  show_available_recipes_with_item_as_an_ingredient
       [iteminfo][recipes]
-  pocket info for a simple container
+  pocket_info_for_a_simple_container
       [container][iteminfo][pocket]
-  pocket info units - imperial or metric
+  pocket_info_units_-_imperial_or_metric
       [iteminfo][pocket][units]
-  pocket info for a multi-pocket item
+  pocket_info_for_a_multi-pocket_item
       [iteminfo][multiple][pocket]
-  ammo restriction info
+  ammo_restriction_info
       [ammo_restriction][iteminfo]
   vol_to_info
       [iteminfo][volume]
   weight_to_info
       [iteminfo][weight]
-  final info
+  final_info
       [final][iteminfo]
-  Armor values preserved after copy-from
+  Armor_values_preserved_after_copy-from
       [armor][iteminfo][protection]
-  item sizing display
+  item_sizing_display
       [display_name][item][iteminfo][sizing]
-  display name includes item contents
+  display_name_includes_item_contents
+      [contents][display_name][item]
+  display_name_rotten_food
       [contents][display_name][item]
   manhack
       [iuse_actor][manhack]
-  tool transform when activated
+  tool_transform_when_activated
       [iuse][tool][transform]
   cut_up_yields
   eyedrops
@@ -1016,9 +1128,9 @@ All available test cases:
       [antiparasitic][iuse]
   anticonvulsant
       [anticonvulsant][iuse]
-  oxygen tank
+  oxygen_tank
       [iuse][oxygen_bottle]
-  caffeine and atomic caffeine
+  caffeine_and_atomic_caffeine
       [atomic_caff][caff][iuse]
   towel
       [iuse][towel]
@@ -1034,7 +1146,7 @@ All available test cases:
       [iuse][xanax]
   avoid_serializing_default_values
       [json]
-  spell_type handles all members
+  spell_type_handles_all_members
       [json]
   serialize_colony
       [json]
@@ -1050,6 +1162,8 @@ All available test cases:
       [json][translation]
   translation_text_style_check_error_recovery
       [json][translation]
+  correct_cursor_position_for_unicode_json_error
+      [json]
   jsonin_get_string
       [json]
   item_colony_ser_deser
@@ -1060,7 +1174,7 @@ All available test cases:
       [line]
   test_normalized_angle
       [line]
-  Test bounds for mapping x/y/z/ offsets to direction enum
+  Test_bounds_for_mapping_x/y/z/_offsets_to_direction_enum
       [line]
   direction_from
       [coords][line][point]
@@ -1074,75 +1188,79 @@ All available test cases:
       [line]
   coord_point_line_to_consistency
       [coords][line][point]
-  list basics
+  list_basics
       [list]
-  list insert and erase
+  list_insert_and_erase
       [list]
-  list merge
+  list_merge
       [list]
-  list splice
+  list_splice
       [list]
-  list sort and reverse
+  list_sort_and_reverse
       [list]
-  list unique
+  list_unique
       [list]
-  list remove
+  list_remove
       [list]
-  list reserve
+  list_reserve
       [list]
-  list resize
+  list_resize
       [list]
-  list assign
+  list_assign
       [list]
-  list insert
+  list_insert
       [list]
-  list emplace, move, copy, and reverse iterate
+  list_emplace_move_copy_and_reverse_iterate
       [list]
-  list reorder
+  list_reorder
       [list]
-  list insertion styles
+  list_insertion_styles
       [list]
-  list perfect forwarding
+  list_perfect_forwarding
       [list]
   line_attack
       [magic]
   remove_field_fd_fatigue
       [magic]
-  spell name
+  spell_name
       [magic][name][spell]
-  spell level
+  spell_level
       [level][magic][spell]
-  experience to gain spell levels
+  experience_to_gain_spell_levels
       [level][magic][spell][xp]
-  spell damage
+  spell_damage
       [damage][magic][spell]
-  spell duration
+  spell_duration
       [duration][magic][spell]
-  permanent spell duration depends on effect and level
+  permanent_spell_duration_depends_on_effect_and_level
       [magic][permanent][spell]
-  spell range
+  spell_range
       [magic][range][spell]
-  spell area of effect
+  spell_area_of_effect
       [aoe][magic][spell]
-  spell effect - target_attack
+  spell_effect_-_target_attack
       [effect][magic][spell][target_attack]
-  spell effect - summon
+  spell_effect_-_summon
       [effect][magic][spell][summon]
-  spell effect - recover_energy
+  spell_effect_-_recover_energy
       [effect][magic][recover_energy][spell]
   make_static_macro_test
       [make_static_macro]
-  mx_minefield real spawn
+  map_bash_chances
+      [bash][map]
+  map_bash_ephemeral_persistence
+      [bash][map]
+  mx_minefield_real_spawn
       [!mayfail][map_extra][overmap]
-  mx_minefield theoretical spawn
+  mx_minefield_theoretical_spawn
       [map_extra][overmap]
-  Radius one 2D square centered at origin.
+  Radius_one_2D_square_centered_at_origin
       [tripoint_range]
-  Radius one 2D square centered at -4/-4/0.
+  Radius_one_2D_square_centered_at_-4/-4/0
       [tripoint_range]
-  Radius one 2D square centered at -4/-4/0 in abs_omt coords.
+  Radius_one_2D_square_centered_at_-4/-4/0_in_abs_omt_coords
       [tripoint_range]
-  Radius three 3D square centered at 8/8/1.
+  Radius_three_3D_square_centered_at_8/8/1
       [tripoint_range]
   tripoint_range_iteration_order
       [tripoint_range]
@@ -1166,7 +1284,7 @@ All available test cases:
       [map_memory]
   map_memory_forgets
       [map_memory]
-  shift_map_memory_seen_cache
+  shift_map_memory_bitset_cache
   map_coordinate_conversion_functions
   destroy_grabbed_furniture
   map_bounds_checking
@@ -1189,46 +1307,50 @@ All available test cases:
   mapgen_place_vehicles
   mapgen_remove_npcs
   mapgen_remove_vehicles
-  martial arts
+  martial_arts
       [martial_arts]
-  Martial art required weapon categories
+  Martial_art_required_weapon_categories
       [martial_arts]
-  Resistance vs. material portions
+  Martial_art_technique_conditionals
+      [martial_arts]
+  Resistance_vs_material_portions
       [material]
-  Portioned material flammability
+  Portioned_material_flammability
       [material]
-  Glass portion breakability
+  Glass_portion_breakability
       [material][slow]
+  Override_derived_resistance
+      [material]
   math_parser_parsing
       [math_parser]
   math_parser_dialogue_integration
       [math_parser]
   mdarray_default_size_sensible
       [mdarray]
-  monster::get_hit_base
+  monster_get_hit_base
       [hit][melee][monster]
-  Character::get_hit_base
+  Character_get_hit_base
       [character][dex][hit][melee]
-  monster::get_dodge_base
+  monster_get_dodge_base
       [dodge][melee][monster]
-  Character::get_dodge_base
+  Character_get_dodge_base
       [character][dex][dodge][melee][skill]
-  monster::get_dodge with effects
+  monster_get_dodge_with_effects
       [dodge][effect][melee][monster]
-  player::get_dodge
+  player_get_dodge
       [dodge][melee][player]
-  player::get_dodge with effects
+  player_get_dodge_with_effects
       [dodge][effect][melee][player]
-  player::get_dodge while grabbed
-      [dodge][grab][melee][player]
-  player::get_dodge stamina effects
+  player_get_dodge_stamina_effects
       [dodge][melee][player][stamina]
-  Charcter can dodge
-  Incapacited character can't dodge
-  Melee skill training caps
+  Charcter_can_dodge
+  Incapacited_character_can_not_dodge
+  Melee_skill_training_caps
       [melee][melee_training_cap][skill]
-  Damage type effectiveness vs. monster resistance
-      [damage][melee]
+  Damage_type_effectiveness_vs_monster_resistance
+      [damage][eoc][melee]
+  Damage_type_EOCs
+      [damage][eoc]
   memorials
       [memorial]
   convert_legacy_memorial_log
@@ -1237,25 +1359,25 @@ All available test cases:
       [memorial]
   mission_goal_condition_test
       [mission]
-  food enjoyability
+  food_enjoyability
       [food][fun][modify_morale]
-  dining with table and chair
+  dining_with_table_and_chair
       [chair][food][modify_morale][table]
-  eating hot food
+  eating_hot_food
       [food][hot][modify_morale]
   drugs
       [drug][food][modify_morale]
   cannibalism
       [cannibal][food][modify_morale]
-  sweet junk food
+  sweet_junk_food
       [food][junk][modify_morale][sweet]
-  junk food that is not ingested
+  junk_food_that_is_not_ingested
       [junk][modify_morale][no_ingest]
-  food allergies and intolerances
+  food_allergies_and_intolerances
       [allergy][food][modify_morale]
-  saprophage character
+  saprophage_character
       [food][modify_morale][saprophage]
-  ursine honey
+  ursine_honey
       [food][honey][modify_morale][ursine]
   zapback_npc_unarmed
       [mondefense]
@@ -1283,15 +1405,15 @@ All available test cases:
       [monfactions][monster]
   monfaction_extend
       [monfactions][monster]
-  Event-based monster spawns do not spawn outside event
+  Event-based_monster_spawns_do_not_spawn_outside_event
       [mongroup][monster]
-  Event-based monsters from an event-only mongroup
+  Event-based_monsters_from_an_event-only_mongroup
       [mongroup][monster]
-  Using mon_null as mongroup default monster
+  Using_mon_null_as_mongroup_default_monster
       [mongroup]
-  Nested monster groups spawn chance
+  Nested_monster_groups_spawn_chance
       [mongroup]
-  Nested monster group pack size
+  Nested_monster_group_pack_size
       [mongroup]
   mongroup_sets_quantity_correctly
       [mongroup]
@@ -1305,8 +1427,16 @@ All available test cases:
       [reachability][vision]
   monster_throwing_sanity_test
       [balance][throwing]
-  Mattack dialog condition test
+  Mattack_dialog_condition_test
       [mattack]
+  Targeted_grab_removal_test
+      [grab][mattack]
+  Ranged_pull_tests
+      [grab][mattack]
+  Grab_drag_tests
+      [drag][grab][mattack]
+  Unified_grab_break_test
+      [grab][mattack]
   monster_speed_square
       [speed]
   monster_speed_trig
@@ -1317,19 +1447,19 @@ All available test cases:
       [monster]
   limit_mod_size_bonus
       [monster]
-  monsters shouldn't see through floors
+  monsters_should_not_see_through_floors
       [vision]
-  moon phase repeats once per synodic month
+  moon_phase_repeats_once_per_synodic_month
       [calendar][moon][phase][synodic]
-  lunar month is scaled by season default ratio
+  lunar_month_is_scaled_by_season_default_ratio
       [calendar][month][moon][season]
-  moon phases each day for a month
+  moon_phases_each_day_for_a_month
       [calendar][moon][phase]
-  moon phase changes at noon
+  moon_phase_changes_at_noon
       [calendar][change][moon][phase]
-  moonlight at dawn and dusk
+  moonlight_at_dawn_and_dusk
       [calendar][dawn][dusk][moon][moonlight]
-  moonlight for each phase
+  moonlight_for_each_phase
       [calendar][moon][moonlight][phase]
   player_morale_empty
       [player_morale]
@@ -1355,39 +1485,40 @@ All available test cases:
       [player_morale]
   player_morale_stacking
       [player_morale]
-  being knocked down triples movement cost
+  being_knocked_down_triples_movement_cost
       [downed][move_cost]
-  footwear may affect movement cost
+  footwear_may_affect_movement_cost
       [move_cost][shoes]
-  mutations may affect movement cost
+  mutations_may_affect_movement_cost
       [move_cost][mutation]
-  Crawl score effects on movement cost
+  Crawl_score_effects_on_movement_cost
       [move_cost]
-  mutation category strength based on current mutations
+  mutation_category_strength_based_on_current_mutations
       [category][mutations]
-  Having all mutations give correct highest category
+  Having_all_mutations_give_correct_highest_category
       [mutations][strongest]
-  Having all pre-threshold mutations gives a sensible threshold breach power
+  Having_all_pre-threshold_mutations_gives_a_sensible_threshold_breach_power
       [breach][mutations]
-  Mutation/starting trait interactions
+  Mutation/starting_trait_interactions
       [mutations]
-  Scout and Topographagnosia traits affect overmap sight range
+  Scout_and_Topographagnosia_traits_affect_overmap_sight_range
       [mutations][overmap]
-  The various type of triggers work
+  The_various_type_of_triggers_work
       [mutations]
-  All valid mutations can be purified
+  All_valid_mutations_can_be_purified
       [mutations][purifier]
-  Chance of bad mutations vs instability
+  Chance_of_bad_mutations_vs_instability
       [instability][mutations]
-  The mutation flags are associated to the corresponding base mutations
+  The_mutation_flags_are_associated_to_the_corresponding_base_mutations
       [flags][mutations]
   name_generation
       [name]
   starting_items
       [slow]
-  Generated character with category mutations
+  Generated_character_with_category_mutations
       [mutation]
-  NPC faces zombies
+  enforce_normalized_test_cases
+  NPC_faces_zombies
       [npc_attack]
   npc_blacklist
       [npc][trade]
@@ -1471,13 +1602,12 @@ All available test cases:
       [npc_talk]
   npc_arithmetic
       [npc_talk]
+  test_topic_item_mutator
+      [npc_talk]
   snippet-tag-test
+  npc-board-player-vehicle
   npc-movement
   npc_can_target_player
-  optional_assignment_works
-      [optional]
-  optional_swap
-      [optional]
   option_slider_test
       [option]
   set_and_get_overmap_scents
@@ -1504,7 +1634,7 @@ All available test cases:
       [activity][oxytorch]
   prying
       [activity][prying]
-  activity interruption by distractions
+  activity_interruption_by_distractions
       [activity][interruption]
   rectangle_containment_raw
       [point]
@@ -1554,23 +1684,23 @@ All available test cases:
       [cache][los][map][reachability][vision]
   reachability_vertical
       [cache][los][map][reachability][vision]
-  clearing identified books
+  clearing_identified_books
       [book][clear][identify][reading]
-  identifying unread books
+  identifying_unread_books
       [book][identify][reading]
-  reading a book for fun
+  reading_a_book_for_fun
       [book][fun][reading]
-  character reading speed
+  character_reading_speed
       [character][reading][speed]
-  estimated reading time for a book
+  estimated_reading_time_for_a_book
       [book][reading][time]
-  reasons for not being able to read
+  reasons_for_not_being_able_to_read
       [reading][reasons]
-  determining book mastery
+  determining_book_mastery
       [book][mastery][reading]
-  reading a book for skill
+  reading_a_book_for_skill
       [book][reading][skill]
-  reading a book with an ebook reader
+  reading_a_book_with_an_ebook_reader
       [book][ereader][reading]
   blueprint_autocalc_only
       [blueprint][recipe]
@@ -1600,7 +1730,7 @@ All available test cases:
       [reload]
   speedloader_reloading
       [gun][reload]
-  gunmod reloading
+  gunmod_reloading
       [gun][reload]
   reload_gun_with_integral_magazine
       [gun][reload]
@@ -1636,11 +1766,11 @@ All available test cases:
       [rng]
   random_entry_preserves_constness
       [rng]
-  Rate of rotting
+  Rate_of_rotting
       [rot]
-  Items rot away
+  Items_rot_away
       [rot]
-  Hourly rotpoints
+  Hourly_rotpoints
       [rot]
   safe_reference_returns_correct_object
       [safe_reference]
@@ -1676,11 +1806,11 @@ All available test cases:
       [pathfinding]
   find_overmap_path_bridge
       [pathfinding]
+  skill_rust_occurs
+      [character][skill]
   monster_speed_description
       [monster][speed_description]
-  Test start dates
-  Random dates
-  Random scenario dates
+  Test_start_dates
   stats_tracker_count_events
       [stats]
   stats_tracker_total_events
@@ -1762,21 +1892,21 @@ All available test cases:
       [load][submap]
   submap_computer_load
       [load][submap]
-  submap rotation
+  submap_rotation
       [submap]
-  submap rotation2
+  submap_rotation2
       [submap]
-  daily solar cycle
+  daily_solar_cycle
       [dawn][day][dusk][night][sun]
-  sunlight and moonlight
+  sunlight_and_moonlight
       [moonlight][sun][sunlight]
-  noon sunlight levels
+  noon_sunlight_levels
       [daylight][equinox][solstice][sun]
-  sunrise and sunset
+  sunrise_and_sunset
       [equinox][solstice][sun][sunrise][sunset]
   sun_highest_at_noon
       [sun]
-  noon_sun_doesn't_move_much
+  noon_sun_does_not_move_much
       [sun]
   dawn_dusk_fixed_during_eternal_season
       [sun]
@@ -1794,15 +1924,17 @@ All available test cases:
       [crafting][inventory]
   temp_crafting_inv_test_quality
       [crafting][inventory]
-  Item spawns with right thermal attributes
+  Item_spawns_with_right_thermal_attributes
       [temperature]
-  Rate of temperature change
+  Rate_of_temperature_change
       [temperature]
-  Temperature controlled location
+  Temperature_controlled_location
       [temperature]
   random_snippet_with_small_seed
       [rng][text_snippets]
-  throwing distance test
+  throw_activation
+      [item]
+  throwing_distance_test
       [balance][throwing]
   basic_throwing_sanity_tests
       [balance][throwing]
@@ -1814,27 +1946,27 @@ All available test cases:
       [balance][throwing]
   get_quality
       [quality][tool]
-  battery-powered tool qualities
+  battery-powered_tool_qualities
       [battery][quality][tool]
-  TranslationDocument loads valid MO
+  TranslationDocument_loads_valid_MO
       [translations]
-  TranslationDocument rejects invalid MO
+  TranslationDocument_rejects_invalid_MO
       [translations]
-  TranslationDocument loads all core MO
+  TranslationDocument_loads_all_core_MO
       [translations]
-  No string buffer overlap in TranslationDocument
+  No_string_buffer_overlap_in_TranslationDocument
       [translations]
-  TranslationManager translates message
+  TranslationManager_translates_message
       [translations]
-  TranslationManager returns untranslated message as is
+  TranslationManager_returns_untranslated_message_as_is
       [translations]
-  TranslationManager returns empty string as is
+  TranslationManager_returns_empty_string_as_is
       [translations]
-  TranslationManager translates message with context
+  TranslationManager_translates_message_with_context
       [translations]
   TranslationPluralRulesEvaluator
       [translations]
-  TranslationManager translates plural messages
+  TranslationManager_translates_plural_messages
       [translations]
   translations_sanity_test
       [translations]
@@ -1842,29 +1974,21 @@ All available test cases:
       [translations]
   translations_macro_char_address
       [translations]
-  try_parse_int_simple_parsing - int
+  try_parse_int_simple_parsing
       [try_parse_integer]
-  try_parse_int_simple_parsing - long
+  try_parse_int_locale_parsing
       [try_parse_integer]
-  try_parse_int_simple_parsing - long long
-      [try_parse_integer]
-  try_parse_int_locale_parsing - int
-      [try_parse_integer]
-  try_parse_int_locale_parsing - long
-      [try_parse_integer]
-  try_parse_int_locale_parsing - long long
-      [try_parse_integer]
-  uncraft difficulty and character skill
+  uncraft_difficulty_and_character_skill
       [difficulty][skill][uncraft]
-  uncraft from a damaged item
+  uncraft_from_a_damaged_item
       [damage][uncraft]
   units_have_correct_ratios
       [units]
-  energy parsing from JSON
+  energy_parsing_from_JSON
       [units]
-  power parsing from JSON
+  power_parsing_from_JSON
       [units]
-  time_duration parsing from JSON
+  time_duration_parsing_from_JSON
       [units]
   convert_length
       [convert][length][units]
@@ -1874,33 +1998,34 @@ All available test cases:
       [convert][units][weight]
   convert_velocity
       [convert][units][velocity]
-  angle parsing from JSON
+  angle_parsing_from_JSON
       [units]
   angles_to_trig_functions
   rounding
   Temperatures
       [temperature]
-  Temperature delta
+  Temperature_delta
       [temperature]
-  Specific energy
+  Specific_energy
       [temperature]
   unload_revolver_naked_one_bullet
       [nonmagzine][unload]
   unload_revolver_naked_fully_loaded
       [nonmagzine][unload]
   unseal_and_spill
-  value_ptr copy constructor
+  value_ptr_copy_constructor
       [value_ptr]
-  value_ptr copy assignment
+  value_ptr_copy_assignment
       [value_ptr]
-  value_ptr move constructor
+  value_ptr_move_constructor
       [value_ptr]
-  value_ptr move assignment
+  value_ptr_move_assignment
       [value_ptr]
   vehicle_drag
       [engine][vehicle]
   vehicle_efficiency
       [engine][vehicle]
+  export_vehicle_test
   ensure_fake_parts_enable_on_place
       [vehicle][vehicle_fake]
   ensure_fake_parts_enable_on_turn
@@ -1935,15 +2060,15 @@ All available test cases:
       [vehicle]
   check_capacity_fueltype_handling
       [vehicle]
-  vehicle power with reactor
+  vehicle_power_with_reactor
       [power][vehicle]
-  power loss to cables
+  power_loss_to_cables
       [power][vehicle]
-  Solar power
+  Solar_power
       [power][vehicle]
-  Daily solar power
+  Daily_solar_power
       [power][vehicle]
-  maximum reverse velocity
+  maximum_reverse_velocity
       [power][reverse][vehicle]
   vehicle_ramp_test_59
       [ramp][vehicle]
@@ -1969,13 +2094,15 @@ All available test cases:
       [vehicle]
   starting_bicycle_damaged_pedal
       [vehicle]
-  Unfolding vehicle parts and testing degradation
+  Unfolding_vehicle_parts_and_testing_degradation
       [degradation][item][vehicle]
-  Check folded item damage transfers to parts and vice versa
+  Check_folded_item_damage_transfers_to_parts_and_vice_versa
       [item][vehicle]
   power_cable_stretch_disconnect
-  Racking and unracking tests
+  Racking_and_unracking_tests
       [bikerack][vehicle]
+  autopilot_tests
+      [autopilot][vehicle]
   vehicle_turret
       [gun][magazine][vehicle]
   vision_daylight
@@ -2020,24 +2147,29 @@ All available test cases:
       [vision]
   vision_inside_meth_lab
       [moncam][shadowcasting][vision]
+  pl_sees-oob-nocrash
+      [vision]
   visitable_remove
       [visitable]
   inventory_remove_invalidates_binning_cache
       [inventory][visitable]
   visitable_summation
-  avatar diving
+  visitable_zone_surface_test
+  avatar_diving
       [diving]
+  check_swim_move_cost_and_distance_values
+      [slow][swimming]
   weakpoint_basic
       [monster][weakpoint]
   weakpoint_practice
       [monster][weakpoint]
-  Check order of weakpoint set application
+  Check_order_of_weakpoint_set_application
       [monster][weakpoint]
-  Check damage from weakpoint sets
+  Check_damage_from_weakpoint_sets
       [monster][weakpoint]
-  Check deferred weakpoint set loading
+  Check_deferred_weakpoint_set_loading
       [monster][weakpoint]
-  Check copy-from inheritance between sets and inline weakpoints
+  Check_copy-from_inheritance_between_sets_and_inline_weakpoints
       [monster][weakpoint]
   weary_assorted_tasks
       [activities][weary]
@@ -2047,83 +2179,83 @@ All available test cases:
       [activities][weary]
   weary_24h_tasks
       [activities][weary]
-  weather realism
+  weather_realism
       [weather]
   eternal_season
       [weather]
-  local wind chill calculation
+  local_wind_chill_calculation
       [weather][wind_chill]
-  widget value strings
+  widget_value_strings
       [string][value][widget]
-  text widgets
+  text_widgets
       [text][widget]
-  number widgets with color
+  number_widgets_with_color
       [color][number][widget]
-  graph widgets
+  graph_widgets
       [graph][widget]
-  graph widgets with color
+  graph_widgets_with_color
       [color][graph][widget]
-  widgets showing avatar stats with color for normal value
+  widgets_showing_avatar_stats_with_color_for_normal_value
       [color][stats][widget]
-  widget showing character fatigue status
+  widget_showing_character_fatigue_status
       [widget]
-  widgets showing avatar health with color for normal value
+  widgets_showing_avatar_health_with_color_for_normal_value
       [color][health][widget]
-  widgets showing body temperature and delta
+  widgets_showing_body_temperature_and_delta
       [widget]
-  widgets showing avatar stamina
+  widgets_showing_avatar_stamina
       [avatar][stamina][widget]
-  widgets showing avatar weight
+  widgets_showing_avatar_weight
       [weight][widget]
-  widgets showing avatar attributes
+  widgets_showing_avatar_attributes
       [avatar][widget]
-  widgets showing activity level
+  widgets_showing_activity_level
       [activity][widget]
-  widgets showing move counter and mode
+  widgets_showing_move_counter_and_mode
       [move_mode][widget]
-  thirst and hunger widgets
+  thirst_and_hunger_widgets
       [widget]
-  widgets showing movement cost
+  widgets_showing_movement_cost
       [move_cost][widget]
-  widgets showing Sun and Moon position
+  widgets_showing_Sun_and_Moon_position
       [widget]
-  widget showing body part status text
+  widget_showing_body_part_status_text
       [bp_status][widget]
-  compact bodypart status widgets + legend
+  compact_bodypart_status_widgets_+_legend
       [bp_status][widget]
-  outer armor widget
+  outer_armor_widget
       [armor][widget]
-  radiation badge widget
+  radiation_badge_widget
       [radiation][widget]
-  moon and lighting widgets
+  moon_and_lighting_widgets
       [widget]
-  compass widget
+  compass_widget
       [compass][widget]
-  layout widgets in columns
+  layout_widgets_in_columns
       [columns][layout][widget]
-  widgets showing weather conditions
+  widgets_showing_weather_conditions
       [weather][widget]
-  multi-line overmap text widget
+  multi-line_overmap_text_widget
       [overmap][widget]
-  Custom widget height and multiline formatting
+  Custom_widget_height_and_multiline_formatting
       [widget]
-  Dynamic height for multiline widgets
+  Dynamic_height_for_multiline_widgets
       [widget]
-  Widget alignment
+  Widget_alignment
       [widget]
-  Clause conditions - pure JSON widgets
+  Clause_conditions_-_pure_JSON_widgets
       [clause][condition][widget]
-  widget disabled when empty
+  widget_disabled_when_empty
       [widget]
-  widget rows in columns
+  widget_rows_in_columns
       [widget]
-  W_NO_PADDING widget flag
+  W_NO_PADDING_widget_flag
       [widget]
-  Wield time test
+  Wield_time_test
       [wield]
   zones_custom
       [zones]
-1014 test cases
+1081 test cases
 ```
 </details>
 
