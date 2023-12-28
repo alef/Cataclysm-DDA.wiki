@@ -2282,3 +2282,8 @@ All available test cases:
 "useExtendedRemote": true,
 ...
 ```
+
+## MSBuild cl.exe priority
+```powershell
+wmic process where 'name="cl.exe"' CALL setpriority "idle"
+```
