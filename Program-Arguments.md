@@ -2283,7 +2283,12 @@ All available test cases:
 ...
 ```
 
-## MSBuild cl.exe priority
+## Set cl.exe priority to avoid grind my PC
 ```powershell
 wmic process where 'name="cl.exe"' CALL setpriority "idle"
+```
+
+## Windows Terminal to show UTF-8
+```
+chcp 65001
 ```
