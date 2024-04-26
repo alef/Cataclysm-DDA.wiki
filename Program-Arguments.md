@@ -2292,3 +2292,8 @@ wmic process where 'name="cl.exe"' CALL setpriority "idle"
 ```
 chcp 65001
 ```
+
+## Limit MSBuild and `cl.exe`
+```powershell
+cmake --build --preset whatever -- "/m:1" "/p:CL_MPCount=2"
+```
