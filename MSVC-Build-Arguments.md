@@ -20,9 +20,9 @@
 - [ ] SLN only `/wd4661`
 
 ## Release build ( <- sln  cmake -> )
-- `/Oi` -- `/Ob2`
-- ` ` -- `/TP`
-- ` ` -- `/utf-8`
+- `/Oi` -- `/Ob2` => `/Oi` generate intrinsic functions, `/Ob2` inline function expansion
+- ` ` -- `/TP` => Force C++
+- ` ` -- `/utf-8` => source + exec
 - ` ` -- `/D NDEBUG`
 ...
 
