@@ -2,7 +2,7 @@
 
 - `/wd`s and `/D`s in SLN are double-quoted while are not in CMake.
 
-Debug build:
+## Debug build
 - CMake defaults `/D`: `SDL_SOUND`, `USE_HOME_DIR`, `WIN32`
   - CMake: `GIT_VERSION`
   - SLN: `_DEBUG`
@@ -18,6 +18,13 @@ Debug build:
 - [ ] CMake `/TP` ?
 - [ ] SLN not using `/utf-8` ?
 - [ ] SLN only `/wd4661`
+
+## Release build ( <- sln  cmake -> )
+- `/Oi` -- `/Ob2`
+- ` ` -- `/TP`
+- ` ` -- `/utf-8`
+- ` ` -- `/D NDEBUG`
+...
 
 # Cataclysm-lib-vcpkg-static / Release x64 / Configuration Properties / C/C++ / Command Line
 
