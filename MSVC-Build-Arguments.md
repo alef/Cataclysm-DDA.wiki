@@ -19,12 +19,9 @@ Debug build:
 - [ ] SLN not using `/utf-8` ?
 - [ ] SLN only `/wd4661`
 
-
----
-
 # Cataclysm-lib-vcpkg-static / Release x64 / Configuration Properties / C/C++ / Command Line
 
-````
+```
 /permissive-
 /Yu"Z:\alef\msvc-full-features\..\pch\main-pch.hpp"
 /MP
