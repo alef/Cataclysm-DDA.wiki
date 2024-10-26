@@ -2265,6 +2265,10 @@ All available test cases:
 
 `mount --bind /usr/local/build/linux-tiles-sounds-x64 out/build/linux-tiles-sounds-x64`
 
+# From MSYS to UCRT64
+
+`MSYSTEM=UCRT64 $SHELL -l`
+
 # WLSg
 
 `sudo service dbus start`
@@ -2283,17 +2287,17 @@ All available test cases:
 ...
 ```
 
-## Set cl.exe priority to avoid grind my PC
+# Set cl.exe priority to avoid grind my PC
 ```powershell
 wmic process where 'name="cl.exe"' CALL setpriority "idle"
 ```
 
-## Windows Terminal to show UTF-8
+# Windows Terminal to show UTF-8
 ```
 chcp 65001
 ```
 
-## Limit MSBuild and `cl.exe`
+# Limit MSBuild and `cl.exe`
 ```powershell
 cmake --build --preset whatever -- "/m:1" "/p:CL_MPCount=2"
 ```
